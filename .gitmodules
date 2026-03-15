@@ -1,0 +1,12 @@
+[submodule "pico-sdk"]
+	path = reload-emulator/platforms/rp2040/lib/pico-sdk
+	url = https://github.com/raspberrypi/pico-sdk
+[submodule "tinyusb"]
+	path = reload-emulator/platforms/rp2040/lib/tinyusb
+	url = https://github.com/liamfraser/tinyusb.git
+[submodule "Pico-PIO-USB"]
+	path = reload-emulator/platforms/rp2040/lib/Pico-PIO-USB
+	url = https://github.com/sekigon-gonnoc/Pico-PIO-USB.git
+[submodule "pico-extras"]
+	path = reload-emulator/platforms/rp2040/lib/pico-extras
+	url = https://github.com/raspberrypi/pico-extras.git

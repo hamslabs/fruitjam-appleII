@@ -1,0 +1,7 @@
+BasedOnStyle: Google
+AlignAfterOpenBracket: BlockIndent
+AlignConsecutiveMacros:
+  Enabled: true
+ColumnLimit: 120
+IndentWidth: 4
+SortIncludes: false

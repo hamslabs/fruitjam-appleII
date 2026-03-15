@@ -1,0 +1,15 @@
+# Build artifacts
+reload-emulator/build/
+reload-emulator/picotool/
+
+# Generated disk images and tokenized BASIC binaries
+BowlingFromHighSchool/*.bin
+BowlingFromHighSchool/*.dsk
+BowlingFromHighSchool/dos33_master.dsk
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
